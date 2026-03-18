@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+#Jupyter Notebook
+.ipynb_checkpoints
+
+# Ipython
+profile_default/
+ipython_config.py
+
+# VS Code
+.vscode/
+
